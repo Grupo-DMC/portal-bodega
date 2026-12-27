@@ -1,0 +1,13 @@
+/* Solo bajo 360 px: la demo se sale de la pantalla y aquí el texto baja de línea. Desde 360 px manda bodega.css, igual a la demo. */
+@media (max-width: 359px) {
+  .d-m { flex-wrap: wrap; }
+  .fx-b .btn { white-space: normal; line-height: 1.2; }
+  .er .qt { grid-template-columns: minmax(80px, 110px) minmax(0, 1fr); }
+  .sa-g { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .ag, .sa .seg button { white-space: normal; }
+  .er .qt span { white-space: normal; }
+}
+/* En celular el menú de «Descargar CSV» abre hacia la derecha y la demo hace correr toda la página de lado: aquí se queda quieta. */
+@media (max-width: 700px) {
+  main.wrap { overflow-x: clip; }
+}

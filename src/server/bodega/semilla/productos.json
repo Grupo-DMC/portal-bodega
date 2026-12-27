@@ -1,0 +1,311 @@
+[
+ {
+  "c": "SD51",
+  "o": 2,
+  "d": "SD-51 Master",
+  "f": "Antenas",
+  "s": "RF",
+  "fo": "",
+  "inv": true,
+  "ac": true,
+  "tr": 4,
+  "mi": 6,
+  "b": [
+   14,
+   2
+  ],
+  "me": [
+   "Con embalaje",
+   "175 × 32 × 12 cm",
+   "9,4 kg"
+  ],
+  "ul": "2026-12-07"
+ },
+ {
+  "c": "SD52",
+  "o": 3,
+  "d": "SD-52 Slave",
+  "f": "Antenas",
+  "s": "RF",
+  "fo": "",
+  "inv": true,
+  "ac": true,
+  "tr": 8,
+  "mi": 8,
+  "b": [
+   5,
+   1
+  ],
+  "me": [
+   "Con embalaje",
+   "175 × 32 × 12 cm",
+   "8,1 kg"
+  ],
+  "ul": "2026-12-07"
+ },
+ {
+  "c": "SD60",
+  "o": 4,
+  "d": "SD-60 Master AM",
+  "f": "Antenas",
+  "s": "AM",
+  "fo": "",
+  "inv": true,
+  "ac": true,
+  "tr": 0,
+  "mi": 8,
+  "b": [
+   11,
+   0
+  ],
+  "me": [
+   "El producto",
+   "160 × 30 × 8 cm",
+   "7,2 kg"
+  ],
+  "ul": "2026-10-22"
+ },
+ {
+  "c": "PED-01",
+  "o": 0,
+  "d": "Pedestal acrílico para antena",
+  "f": "Antenas",
+  "s": "RF",
+  "fo": "",
+  "inv": true,
+  "ac": true,
+  "tr": 0,
+  "mi": 6,
+  "b": [
+   18,
+   0
+  ],
+  "me": null,
+  "ul": "2026-10-27"
+ },
+ {
+  "c": "FUE-24",
+  "o": 1,
+  "d": "Fuente de poder 24 V para antena",
+  "f": "Antenas",
+  "s": "—",
+  "fo": "",
+  "inv": true,
+  "ac": true,
+  "tr": 10,
+  "mi": 6,
+  "b": [
+   2,
+   0
+  ],
+  "me": null,
+  "ul": "2026-09-24"
+ },
+ {
+  "c": "ETQ-AM58",
+  "o": 5,
+  "d": "Etiqueta AM 58 kHz",
+  "f": "Etiquetas",
+  "s": "Etiquetas AM",
+  "fo": "Caja x 1000",
+  "inv": true,
+  "ac": true,
+  "tr": 100000,
+  "mi": 50000,
+  "b": [
+   184000,
+   0
+  ],
+  "me": [
+   "La caja",
+   "40 × 30 × 25 cm",
+   "6,5 kg"
+  ],
+  "ul": "2026-12-16"
+ },
+ {
+  "c": "ETQ-RF82",
+  "o": 6,
+  "d": "Etiqueta RF 8,2 MHz 40x40",
+  "f": "Etiquetas",
+  "s": "Etiquetas RF",
+  "fo": "Caja x 1000",
+  "inv": true,
+  "ac": true,
+  "tr": 60000,
+  "mi": 40000,
+  "b": [
+   36000,
+   0
+  ],
+  "me": null,
+  "ul": "2026-11-29"
+ },
+ {
+  "c": "ETQ-RIG",
+  "o": 7,
+  "d": "Rígido Superlock",
+  "f": "Etiquetas",
+  "s": "Rígidos",
+  "fo": "Caja x 500",
+  "inv": true,
+  "ac": true,
+  "tr": 0,
+  "mi": 1000,
+  "b": [
+   3200,
+   0
+  ],
+  "me": null,
+  "ul": "2026-12-18"
+ },
+ {
+  "c": "DES-01",
+  "o": 8,
+  "d": "Desactivador AM",
+  "f": "Desactivadores",
+  "s": "Desactivadores AM",
+  "fo": "",
+  "inv": true,
+  "ac": true,
+  "tr": 0,
+  "mi": 5,
+  "b": [
+   6,
+   1
+  ],
+  "me": [
+   "El producto",
+   "30 × 20 × 6 cm",
+   "2,1 kg"
+  ],
+  "ul": "2026-11-09"
+ },
+ {
+  "c": "DES-REM",
+  "o": 9,
+  "d": "Removedor magnético",
+  "f": "Desactivadores",
+  "s": "Removedores",
+  "fo": "",
+  "inv": true,
+  "ac": true,
+  "tr": 0,
+  "mi": 10,
+  "b": [
+   22,
+   0
+  ],
+  "me": null,
+  "ul": "2026-11-04"
+ },
+ {
+  "c": "CP-01",
+  "o": 10,
+  "d": "Contador de personas",
+  "f": "Contadores",
+  "s": "Infrarrojo",
+  "fo": "",
+  "inv": true,
+  "ac": true,
+  "tr": 4,
+  "mi": 6,
+  "b": [
+   2,
+   1
+  ],
+  "me": [
+   "El producto",
+   "18 × 8 × 5 cm",
+   "380 g"
+  ],
+  "ul": "2026-10-05"
+ },
+ {
+  "c": "CP-3D",
+  "o": 11,
+  "d": "Contador 3D estéreo",
+  "f": "Contadores",
+  "s": "Visión 3D",
+  "fo": "",
+  "inv": true,
+  "ac": true,
+  "tr": 0,
+  "mi": 4,
+  "b": [
+   8,
+   0
+  ],
+  "me": null,
+  "ul": "2026-12-12"
+ },
+ {
+  "c": "MAT-01",
+  "o": 12,
+  "d": "Materiales de instalación",
+  "f": "Materiales",
+  "s": "Kits de instalación",
+  "fo": "Kit",
+  "inv": true,
+  "ac": true,
+  "tr": 0,
+  "mi": 20,
+  "b": [
+   40,
+   12
+  ],
+  "me": null,
+  "ul": "2026-11-26"
+ },
+ {
+  "c": "CAB-UTP",
+  "o": 13,
+  "d": "Cable UTP Cat6",
+  "f": "Materiales",
+  "s": "Cableado",
+  "fo": "Rollo x 305 m",
+  "inv": true,
+  "ac": true,
+  "tr": 0,
+  "mi": 500,
+  "b": [
+   1850,
+   305
+  ],
+  "me": null,
+  "ul": "2026-11-14"
+ },
+ {
+  "c": "ETQ-RF30",
+  "o": -1,
+  "d": "Etiqueta RF 8,2 MHz 30x30 (discontinuada)",
+  "f": "Etiquetas",
+  "s": "Etiquetas RF",
+  "fo": "Caja x 1000",
+  "inv": true,
+  "ac": false,
+  "ul": ""
+ },
+ {
+  "c": "INS-01",
+  "o": 14,
+  "d": "Instalación",
+  "f": "Servicios",
+  "s": "Instalación",
+  "fo": "",
+  "inv": false,
+  "ac": true,
+  "ul": ""
+ },
+ {
+  "c": "VIA",
+  "o": 15,
+  "d": "Viáticos",
+  "f": "Servicios",
+  "s": "Viáticos",
+  "fo": "",
+  "inv": false,
+  "ac": true,
+  "ul": ""
+ }
+]

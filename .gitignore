@@ -21,6 +21,17 @@ id_rsa*
 id_ed25519*
 secrets/
 credentials*.json
+sql/local/
+
+# ── Solo en el equipo: el repositorio es público ──
+# Scripts, permisos y diseño de la base, y código retirado.
+/sql/
+/docs/bd/
+/_ELIMINADOS/
+/db/
+*.sql
+*.rdp
+*.har
 service-account*.json
 .npmrc
 .yarnrc.yml
@@ -139,3 +150,6 @@ $RECYCLE.BIN/
 # ── Archivos temporales de Office (por si se guardan planillas junto al código) ──
 ~$*
 .~lock.*
+
+# ── Comparador demo contra app ──
+comparacion/

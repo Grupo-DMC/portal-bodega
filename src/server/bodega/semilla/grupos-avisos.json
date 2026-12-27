@@ -1,0 +1,153 @@
+[
+ [
+  "Cotizaciones y despachos",
+  "Despachos",
+  [
+   [
+    "cot",
+    "Llega una cotización aprobada",
+    "avisar"
+   ],
+   [
+    "vence",
+    "Una reserva está por vencer",
+    "avisar"
+   ],
+   [
+    "vencida",
+    "Una reserva vence",
+    "avisar"
+   ],
+   [
+    "desp",
+    "Registra un despacho",
+    "mostrar"
+   ],
+   [
+    "cierre",
+    "Cierra una cotización con saldo",
+    "mostrar"
+   ],
+   [
+    "resv",
+    "Descarta o repone una reserva",
+    "avisar"
+   ]
+  ]
+ ],
+ [
+  "Entradas y salidas",
+  "Bodega",
+  [
+   [
+    "ent",
+    "Ingresa mercadería",
+    "mostrar"
+   ],
+   [
+    "dev",
+    "Registra una devolución",
+    "avisar"
+   ],
+   [
+    "rev",
+    "Revisa una devolución",
+    "mostrar"
+   ],
+   [
+    "sal",
+    "Registra una salida manual",
+    "mostrar"
+   ]
+  ]
+ ],
+ [
+  "Stock",
+  "Stock",
+  [
+   [
+    "cero",
+    "Un producto queda sin stock",
+    "avisar"
+   ],
+   [
+    "bajo",
+    "Un producto queda bajo el mínimo",
+    "avisar"
+   ],
+   [
+    "cerca",
+    "Un producto queda cerca del mínimo",
+    "mostrar"
+   ],
+   [
+    "minimo",
+    "Cambia el mínimo de un producto",
+    "avisar"
+   ],
+   [
+    "segui",
+    "Anota qué se hizo con un producto crítico",
+    "mostrar"
+   ]
+  ]
+ ],
+ [
+  "Control",
+  "Control",
+  [
+   [
+    "conteo",
+    "Envía un conteo a aprobación",
+    "avisar"
+   ],
+   [
+    "ajuste",
+    "Ajusta stock por un conteo",
+    "mostrar"
+   ]
+  ]
+ ],
+ [
+  "Maestros",
+  "Maestros",
+  [
+   [
+    "prod",
+    "Crea, edita o desactiva un producto",
+    "mostrar"
+   ],
+   [
+    "fam",
+    "Cambia una familia o subfamilia",
+    "mostrar"
+   ],
+   [
+    "bod",
+    "Cambia una bodega",
+    "mostrar"
+   ],
+   [
+    "audi",
+    "Cierra la auditoría de una bodega",
+    "avisar"
+   ]
+  ]
+ ],
+ [
+  "Sistema",
+  "Sistema",
+  [
+   [
+    "conf",
+    "Cambia la configuración",
+    "mostrar"
+   ],
+   [
+    "cuenta",
+    "Cambia sus datos de cuenta",
+    "ocultar"
+   ]
+  ]
+ ]
+]
