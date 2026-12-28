@@ -1,0 +1,287 @@
+[
+ {
+  "id": "COT20918",
+  "cl": "Sodimac S.A.",
+  "rut": "99.000.001-8",
+  "ej": "Rodrigo Salinas",
+  "es": "Pendiente",
+  "ob": "Apertura tienda Sodimac Temuco",
+  "it": [
+   [
+    "SD51",
+    6,
+    0
+   ],
+   [
+    "SD52",
+    6,
+    0
+   ],
+   [
+    "MAT-01",
+    12,
+    0
+   ],
+   [
+    "CAB-UTP",
+    300,
+    0
+   ],
+   [
+    "INS-01",
+    6,
+    0
+   ]
+  ],
+  "ap": "2026-12-18",
+  "ve": "2027-01-02"
+ },
+ {
+  "id": "COT20887",
+  "cl": "CASAIDEAS",
+  "rut": "99.000.002-6",
+  "ej": "Gustavo Coloma",
+  "es": "Pendiente",
+  "ob": "Antenas Osorno Casa Ideas",
+  "it": [
+   [
+    "SD51",
+    2,
+    0
+   ],
+   [
+    "SD52",
+    2,
+    0
+   ],
+   [
+    "INS-01",
+    4,
+    0
+   ],
+   [
+    "MAT-01",
+    4,
+    0
+   ],
+   [
+    "VIA",
+    1,
+    0
+   ]
+  ],
+  "ap": "2026-12-18",
+  "ve": "2026-12-30"
+ },
+ {
+  "id": "COT20912",
+  "cl": "Hites",
+  "rut": "99.000.003-4",
+  "ej": "Carolina Muñoz",
+  "es": "Pendiente",
+  "ob": "Reposición etiquetas temporada",
+  "it": [
+   [
+    "ETQ-RF82",
+    20000,
+    0
+   ],
+   [
+    "ETQ-RIG",
+    1000,
+    0
+   ]
+  ],
+  "ap": "2026-12-17",
+  "ve": "2027-01-01"
+ },
+ {
+  "id": "COT20905",
+  "cl": "Tricot S.A.",
+  "rut": "99.000.004-2",
+  "ej": "Rodrigo Salinas",
+  "es": "Pendiente",
+  "ob": "Contadores tiendas zona sur",
+  "it": [
+   [
+    "CP-3D",
+    3,
+    0
+   ],
+   [
+    "CP-01",
+    2,
+    0
+   ],
+   [
+    "INS-01",
+    3,
+    0
+   ],
+   [
+    "VIA",
+    1,
+    0
+   ]
+  ],
+  "ap": "2026-12-14",
+  "ve": "2026-12-29"
+ },
+ {
+  "id": "COT20901",
+  "cl": "Falabella Retail S.A.",
+  "rut": "99.000.005-0",
+  "ej": "Carolina Muñoz",
+  "es": "Parcial",
+  "ob": "Etiquetas AM + desactivadores",
+  "it": [
+   [
+    "ETQ-AM58",
+    50000,
+    20000
+   ],
+   [
+    "DES-01",
+    4,
+    0
+   ],
+   [
+    "INS-01",
+    2,
+    0
+   ]
+  ],
+  "ap": "2026-12-13",
+  "ve": "2027-01-07"
+ },
+ {
+  "id": "COT20895",
+  "cl": "Farmacias Ahumada",
+  "rut": "99.000.006-9",
+  "ej": "Gustavo Coloma",
+  "es": "Parcial",
+  "ob": "Etiquetado cadena farmacias",
+  "it": [
+   [
+    "ETQ-AM58",
+    30000,
+    10000
+   ],
+   [
+    "DES-REM",
+    6,
+    6
+   ]
+  ],
+  "ap": "2026-12-11",
+  "ve": "2026-12-26"
+ },
+ {
+  "id": "COT20874",
+  "cl": "Cencosud Retail S.A. (Paris)",
+  "rut": "99.000.007-7",
+  "ej": "Gustavo Coloma",
+  "es": "Parcial",
+  "ob": "Paris Costanera, recambio de antenas",
+  "it": [
+   [
+    "SD51",
+    4,
+    2
+   ],
+   [
+    "SD52",
+    4,
+    2
+   ],
+   [
+    "CP-01",
+    2,
+    0
+   ],
+   [
+    "MAT-01",
+    6,
+    3
+   ],
+   [
+    "INS-01",
+    6,
+    0
+   ]
+  ],
+  "ap": "2026-12-05",
+  "ve": "2026-12-25"
+ },
+ {
+  "id": "COT20860",
+  "cl": "Comercial ECCSA S.A. (Ripley)",
+  "rut": "99.000.008-5",
+  "ej": "Gustavo Coloma",
+  "es": "Vencida",
+  "ob": "Antenas AM Ripley Parque Arauco",
+  "it": [
+   [
+    "SD60",
+    2,
+    0
+   ],
+   [
+    "INS-01",
+    1,
+    0
+   ]
+  ],
+  "ap": "2026-11-26",
+  "ve": "2026-12-16"
+ },
+ {
+  "id": "COT20851",
+  "cl": "Corona S.A.",
+  "rut": "99.000.009-3",
+  "ej": "Carolina Muñoz",
+  "es": "Completa",
+  "ob": "",
+  "it": [
+   [
+    "SD51",
+    2,
+    2
+   ],
+   [
+    "SD52",
+    2,
+    2
+   ],
+   [
+    "INS-01",
+    2,
+    2
+   ]
+  ],
+  "ap": "2026-11-22",
+  "ve": "2026-12-12"
+ },
+ {
+  "id": "COT20842",
+  "cl": "Walmart Chile S.A.",
+  "rut": "99.000.010-7",
+  "ej": "Rodrigo Salinas",
+  "es": "Cerrada",
+  "ob": "Cliente redujo alcance",
+  "it": [
+   [
+    "ETQ-AM58",
+    40000,
+    25000
+   ],
+   [
+    "DES-01",
+    2,
+    2
+   ]
+  ],
+  "ap": "2026-11-14",
+  "ve": "2026-12-04"
+ }
+]

@@ -1,0 +1,126 @@
+// Cada estado de la demo que la app tiene que igualar. Los pasos se ejecutan igual en las dos.
+// Paso: ['click', selector] · ['fill', selector, texto] · ['select', selector, valor] · ['press', tecla]
+const c = (s) => ['click', s], f = (s, t) => ['fill', s, t], sel = (s, v) => ['select', s, v];
+export const ESTADOS = [
+  // ---- 1 marco: barra, menú, campana
+  { v: 'marco', n: 'menu-operacion', r: '/', p: [c('.menu-toggle?'), c('[aria-controls=dd-op]')] },
+  { v: 'marco', n: 'menu-control', r: '/', p: [c('.menu-toggle?'), c('[aria-controls=dd-ctl]')] },
+  { v: 'marco', n: 'menu-maestros', r: '/', p: [c('.menu-toggle?'), c('[aria-controls=dd-mae]')] },
+  { v: 'marco', n: 'campana', r: '/', p: [c('#nb')] },
+  { v: 'marco', n: 'campana-avisos', r: '/', p: [c('#nb'), c('#nd [data-t=avisos]')] },
+  { v: 'marco', n: 'campana-mis-cambios', r: '/', p: [c('#nb'), c('#nd [data-t=mios]')] },
+  { v: 'marco', n: 'campana-que-quiero-ver', r: '/', p: [c('#nb'), c('#nd [data-n=cfg]')] },
+  // ---- 2 inicio
+  { v: 'inicio', n: 'inicio', r: '/' },
+  { v: 'inicio', n: 'otro-producto', r: '/', p: [c('[data-bay=SD52]')] },
+  { v: 'inicio', n: 'mas-despachados', r: '/', p: [c('[data-rk=ro]')] },
+  { v: 'inicio', n: 'siete-dias', r: '/', p: [c('[data-p="7"]')] },
+  { v: 'inicio', n: 'movimientos-producto', r: '/', p: [c('#tag [data-mv]')] },
+  { v: 'inicio', n: 'documento', r: '/', p: [c('#in4 li button')] },
+  // ---- 3 despacho
+  { v: 'despacho', n: 'elegir', r: '/despacho' },
+  { v: 'despacho', n: 'filtros', r: '/despacho', p: [c('#dq .cq-f')] },
+  { v: 'despacho', n: 'buscar', r: '/despacho', p: [f('#dq input', 'sodi')] },
+  { v: 'despacho', n: 'no-despachable', r: '/despacho', p: [f('#dq input', '20860')] },
+  { v: 'despacho', n: 'cot20874', r: '/despachar/COT20874' },
+  { v: 'despacho', n: 'cot20918-cargar-todo', r: '/despachar/COT20918', p: [c('#dall')] },
+  { v: 'despacho', n: 'cot20887', r: '/despachar/COT20887' },
+  // ---- 4 cotizaciones
+  { v: 'cotizaciones', n: 'lista', r: '/cotizaciones' },
+  { v: 'cotizaciones', n: 'filtros', r: '/cotizaciones', p: [c('#cqf')] },
+  // ---- 5 parciales
+  { v: 'parciales', n: 'lista', r: '/parciales' },
+  { v: 'parciales', n: 'cerrar', r: '/parciales', p: [c('[data-close=COT20874]')] },
+  // ---- 6 entradas
+  { v: 'entradas', n: 'packing', r: '/entradas' },
+  { v: 'entradas', n: 'packing-ejemplo', r: '/entradas', p: [c('#ene')] },
+  { v: 'entradas', n: 'devolucion', r: '/entradas', p: [c('#ent2')] },
+  { v: 'entradas', n: 'devolucion-buscar', r: '/entradas', p: [c('#ent2'), f('#dvq', 'cot20874')] },
+  // ---- 7 revisión y devoluciones
+  { v: 'revision', n: 'por-revisar', r: '/revision' },
+  { v: 'revision', n: 'filtros', r: '/revision', p: [c('#rq .cq-f')] },
+  { v: 'revision', n: 'historial', r: '/devoluciones' },
+  { v: 'revision', n: 'historial-abierta', r: '/devoluciones', p: [c('[data-id=DEV-0142] .ra-b')] },
+  // ---- 8 salida manual
+  { v: 'salida', n: 'vacia', r: '/salida-manual' },
+  { v: 'salida', n: 'con-productos', r: '/salida-manual', p: [c('[data-c=SD51] .ag'), c('[data-m="Préstamo a técnico"]')] },
+  { v: 'salida', n: 'de-mas', r: '/salida-manual', p: [c('[data-c=SD52] .ag'), f('[data-c=SD52] input', '9')] },
+  { v: 'salida', n: 'motivo-otro', r: '/salida-manual', p: [c('[data-c=PED-01] .ag'), c('[data-m=Otro]')] },
+  { v: 'salida', n: 'filtros', r: '/salida-manual', p: [c('#saq .cq-f')] },
+  // ---- 9 inventario y ficha
+  { v: 'inventario', n: 'lista', r: '/inventario' },
+  { v: 'inventario', n: 'filtros', r: '/inventario', p: [c('#iq .cq-f')] },
+  { v: 'inventario', n: 'buscar', r: '/inventario', p: [f('#iq input', 'sd5')] },
+  { v: 'inventario', n: 'sin-resultados', r: '/inventario', p: [f('#iq input', 'zzzz')] },
+  { v: 'inventario', n: 'csv', r: '/inventario', p: [c('[data-csv=inventario] .btn')] },
+  { v: 'inventario', n: 'movimientos', r: '/inventario', p: [c('[data-mv=SD51]')] },
+  { v: 'inventario', n: 'ficha-sd51', r: '/ficha/SD51' },
+  { v: 'inventario', n: 'ficha-fue24', r: '/ficha/FUE-24' },
+  { v: 'inventario', n: 'ficha-servicio', r: '/ficha/VIA' },
+  // ---- 10 reservas
+  { v: 'reservas', n: 'lista', r: '/reservas' },
+  { v: 'reservas', n: 'por-cotizacion', r: '/reservas', p: [c('[data-w=c]')] },
+  { v: 'reservas', n: 'estado', r: '/reservas', p: [c('[data-st=COT20874]')] },
+  { v: 'reservas', n: 'descartar', r: '/reservas', p: [c('[data-no=COT20874][data-c=SD52]')] },
+  // ---- 11 stock crítico
+  { v: 'critico', n: 'lista', r: '/stock-critico' },
+  { v: 'critico', n: 'cambiar-minimo', r: '/stock-critico', p: [c('.sc-t'), c('[data-a=min]')] },
+  { v: 'critico', n: 'nota', r: '/stock-critico', p: [c('.sc-t'), c('[data-a=nota]')] },
+  // ---- 12 movimientos
+  { v: 'movimientos', n: 'por-dia', r: '/movimientos' },
+  { v: 'movimientos', n: 'tabla', r: '/movimientos', p: [c('[data-mw=t]')] },
+  { v: 'movimientos', n: 'filtros', r: '/movimientos', p: [c('#mq .cq-f')] },
+  { v: 'movimientos', n: 'un-dia', r: '/movimientos', p: [c('[data-dy="17/12/2026"]')] },
+  { v: 'movimientos', n: 'documento', r: '/movimientos', p: [c('#mol [data-ev]')] },
+  // ---- 13 toma de inventario
+  { v: 'toma', n: 'lista', r: '/toma-inventario' },
+  { v: 'toma', n: 'por-familia', r: '/toma-inventario', p: [c('[data-tm=f]')] },
+  { v: 'toma', n: 'por-producto', r: '/toma-inventario', p: [c('[data-tm=p]')] },
+  { v: 'toma', n: 'contando', r: '/conteo/CNT-0033' },
+  { v: 'toma', n: 'por-aprobar', r: '/conteo/CNT-0034' },
+  { v: 'toma', n: 'ajustado', r: '/conteo/CNT-0031' },
+  { v: 'toma', n: 'programado', r: '/conteo/CNT-0032' },
+  // ---- 14 productos
+  { v: 'productos', n: 'lista', r: '/productos' },
+  { v: 'productos', n: 'con-foto', r: '/productos', p: [c('[data-pw=g]')] },
+  { v: 'productos', n: 'pagina-2', r: '/productos', p: [c('#pr [aria-label="Página 2"]')] },
+  { v: 'productos', n: 'desactivar', r: '/productos', p: [c('[data-off=SD52]')] },
+  { v: 'productos', n: 'nuevo', r: '/producto-nuevo' },
+  { v: 'productos', n: 'nuevo-familia', r: '/producto-nuevo', p: [c('[data-pc=f][data-v=Antenas]')] },
+  { v: 'productos', n: 'editar', r: '/producto-editar/SD51' },
+  // ---- 15 familias
+  { v: 'familias', n: 'estantes', r: '/maestros/familias' },
+  { v: 'familias', n: 'caja', r: '/maestros/familias', p: [c('[data-fb="ANT|ANT-RF"]')] },
+  { v: 'familias', n: 'editar-familia', r: '/maestros/familias', p: [c('[data-ef=ANT]')] },
+  { v: 'familias', n: 'nueva-familia', r: '/maestros/familias', p: [c('[data-nf]')] },
+  { v: 'familias', n: 'nueva-subfamilia', r: '/maestros/familias', p: [c('[data-ns=ETQ]')] },
+  { v: 'familias', n: 'desactivar', r: '/maestros/familias', p: [c('[data-of=ETQ]')] },
+  // ---- 16 bodegas
+  { v: 'bodegas', n: 'lista', r: '/maestros/bodegas' },
+  { v: 'bodegas', n: 'ficha', r: '/bodega/BC' },
+  { v: 'bodegas', n: 'no-desactivar', r: '/maestros/bodegas', p: [c('[data-bo=BC]')] },
+  { v: 'bodegas', n: 'auditar', r: '/auditar/BC' },
+  { v: 'bodegas', n: 'nueva', r: '/bodega-nueva' },
+  { v: 'bodegas', n: 'editar', r: '/bodega-editar/BT' },
+  { v: 'bodegas', n: 'no-existe', r: '/bodega/ZZ' },
+  // ---- 17 configuración
+  { v: 'config', n: 'colores', r: '/configuracion/semaforo' },
+  { v: 'config', n: 'colores-los-dos', r: '/configuracion/semaforo', p: [c('[data-mt=a]')] },
+  { v: 'config', n: 'avisos', r: '/configuracion/avisos' },
+  { v: 'config', n: 'texto-correo', r: '/configuracion/correo' },
+  { v: 'config', n: 'enviar-ahora', r: '/configuracion/correo', p: [c('[data-ev2]')] },
+  { v: 'config', n: 'reservas', r: '/configuracion/reservas' },
+  { v: 'config', n: 'motivos', r: '/configuracion/motivos' },
+  { v: 'config', n: 'personas', r: '/configuracion/personas' },
+  { v: 'config', n: 'agregar-persona', r: '/configuracion/personas', p: [c('.cf-hd [data-pn=""]')] },
+  { v: 'config', n: 'agregar-persona-errores', r: '/configuracion/personas', p: [c('.cf-hd [data-pn=""]'), c('#cfu [type=submit]')] },
+  { v: 'config', n: 'editar-persona', r: '/configuracion/personas', p: [c('[data-pe=lperez]')] },
+  { v: 'config', n: 'agregar-rol', r: '/configuracion/personas', p: [c('[data-rn=""]')] },
+  { v: 'config', n: 'indice', r: '/configuracion' },
+  // ---- 18 mi cuenta
+  { v: 'cuenta', n: 'inicio', r: '/mi-cuenta' },
+  { v: 'cuenta', n: 'con-errores', r: '/mi-cuenta', p: [f('#yo_m', 'malo@'), f('#yo_t', '123'), c('#yod [type=submit]')] },
+  { v: 'cuenta', n: 'clave-lista', r: '/mi-cuenta', p: [f('#yop_a', 'vieja'), f('#yop_n', 'Bodega norte 27'), f('#yop_r', 'Bodega norte 27')] },
+  // ---- piezas comunes
+  { v: 'comunes', n: 'lista-que-filtra', r: '/movimientos', p: [c('#mq .cq-f'), c('#mq select[data-k=pr]'), f('.cbx input', 'sd')] },
+];

@@ -1,0 +1,97 @@
+[
+ {
+  "id": "DEV-0142",
+  "c": "SD51",
+  "q": 1,
+  "cl": "Corona S.A.",
+  "g": "45871",
+  "m": "Antena golpeada en traslado",
+  "cot": "",
+  "log": [
+   {
+    "a": "Luis Pérez",
+    "w": "11/12/2026 11:40",
+    "t": "Registró la devolución",
+    "d": "Antena golpeada en traslado"
+   }
+  ],
+  "f": "2026-12-11"
+ },
+ {
+  "id": "DEV-0145",
+  "c": "DES-01",
+  "q": 1,
+  "cl": "Falabella Retail S.A.",
+  "g": "45902",
+  "m": "Error de pedido",
+  "cot": "",
+  "log": [
+   {
+    "a": "Marcelo Rojas",
+    "w": "14/12/2026 10:02",
+    "t": "Registró la devolución",
+    "d": "Error de pedido"
+   }
+  ],
+  "f": "2026-12-14"
+ },
+ {
+  "id": "DEV-0147",
+  "c": "CP-01",
+  "q": 1,
+  "cl": "Cencosud Retail S.A. (Paris)",
+  "g": "45880",
+  "m": "Falla técnica, no cuenta",
+  "cot": "",
+  "log": [
+   {
+    "a": "Luis Pérez",
+    "w": "15/12/2026 12:10",
+    "t": "Registró la devolución",
+    "d": "Falla técnica, no cuenta"
+   }
+  ],
+  "f": "2026-12-15"
+ },
+ {
+  "id": "DEV-0149",
+  "c": "ETQ-AM58",
+  "q": 2000,
+  "cl": "Farmacias Ahumada",
+  "g": "45911",
+  "m": "Producto sin uso",
+  "cot": "",
+  "log": [
+   {
+    "a": "Luis Pérez",
+    "w": "17/12/2026 17:48",
+    "t": "Registró la devolución",
+    "d": "Producto sin uso"
+   }
+  ],
+  "f": "2026-12-17"
+ },
+ {
+  "id": "DEV-0138",
+  "c": "SD52",
+  "q": 1,
+  "cl": "Corona S.A.",
+  "g": "",
+  "m": "",
+  "cot": "",
+  "done": 1,
+  "bod": "Bodega Técnicos",
+  "e": {
+   "malo": 1
+  },
+  "log": [
+   {
+    "a": "Andrea Vidal",
+    "w": "17/12/2026 11:02",
+    "t": "Revisó la devolución",
+    "d": "1 Dañado. Queda en Bodega Técnicos"
+   }
+  ],
+  "f": ""
+ }
+]
